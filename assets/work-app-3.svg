@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 900" role="img" aria-label="Мастерская 24 — календарь">
+  <rect width="1200" height="900" fill="#f1ede4"/>
+  <rect x="0" y="0" width="1200" height="170" fill="#14151a"/>
+  <text x="70" y="105" font-family="Arial, sans-serif" font-weight="900" font-size="62" letter-spacing="-2" fill="#f1ede4">НЕДЕЛЯ 24</text>
+  <g transform="translate(70 230)">
+    <g stroke="#14151a" stroke-width="2" fill="#fbf8f2">
+      <rect x="0" y="0" width="152" height="540"/><rect x="152" y="0" width="152" height="540"/><rect x="304" y="0" width="152" height="540"/><rect x="456" y="0" width="152" height="540"/>
+      <rect x="608" y="0" width="152" height="540"/><rect x="760" y="0" width="152" height="540"/><rect x="912" y="0" width="152" height="540"/>
+    </g>
+    <g fill="#14151a">
+      <rect x="20" y="18" width="58" height="14"/><rect x="172" y="18" width="58" height="14"/><rect x="324" y="18" width="58" height="14"/><rect x="476" y="18" width="58" height="14"/>
+      <rect x="628" y="18" width="58" height="14"/><rect x="780" y="18" width="58" height="14"/><rect x="932" y="18" width="58" height="14"/>
+    </g>
+    <g stroke="#14151a" stroke-width="2">
+      <rect x="18" y="72" width="116" height="92" fill="#f5c84c"/>
+      <rect x="170" y="196" width="116" height="92" fill="#2d4bff"/>
+      <rect x="322" y="72" width="116" height="92" fill="#ff5b35"/>
+      <rect x="474" y="320" width="116" height="92" fill="#8fe3c0"/>
+      <rect x="626" y="196" width="116" height="92" fill="#e5dfd2"/>
+      <rect x="778" y="72" width="116" height="92" fill="#ff5b35"/>
+      <rect x="930" y="320" width="116" height="92" fill="#f5c84c"/>
+      <rect x="18" y="386" width="116" height="92" fill="#8fe3c0"/>
+      <rect x="474" y="72" width="116" height="92" fill="#fbf8f2"/>
+    </g>
+    <g fill="#14151a">
+      <rect x="34" y="96" width="72" height="10"/><rect x="34" y="118" width="50" height="8" opacity="0.6"/>
+      <rect x="186" y="220" width="72" height="10" fill="#f1ede4"/><rect x="186" y="242" width="50" height="8" fill="#f1ede4" opacity="0.7"/>
+      <rect x="338" y="96" width="72" height="10"/><rect x="490" y="344" width="72" height="10"/><rect x="794" y="96" width="72" height="10"/>
+    </g>
+    <rect x="456" y="0" width="2" height="540" fill="#ff5b35"/>
+  </g>
+  <rect x="40" y="40" width="1120" height="820" fill="none" stroke="#14151a" stroke-width="2" opacity="0.5"/>
+  <text x="70" y="840" font-family="Consolas, monospace" font-size="24" letter-spacing="4" fill="#14151a">FRAME 03 / 03</text>
+</svg>

@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 900" role="img" aria-label="Северный маршрут — дом в снегу">
+  <rect width="1200" height="900" fill="#d9e4f2"/>
+  <circle cx="940" cy="210" r="120" fill="#f5c84c"/>
+  <path d="M0 620 C 220 560 360 590 520 630 C 720 680 930 570 1200 620 L1200 900 L0 900Z" fill="#f7f4ec"/>
+  <g transform="translate(250 330)">
+    <rect x="0" y="150" width="360" height="220" fill="#14151a"/>
+    <path d="M-34 160 L180 20 L394 160Z" fill="#f1ede4" stroke="#14151a" stroke-width="8"/>
+    <path d="M180 20 L180 160" stroke="#14151a" stroke-width="6"/>
+    <rect x="64" y="210" width="78" height="78" fill="#ff5b35" stroke="#f1ede4" stroke-width="5"/>
+    <path d="M103 210 V288 M64 249 H142" stroke="#14151a" stroke-width="4"/>
+    <rect x="236" y="214" width="72" height="156" fill="#2a2d3a"/>
+    <circle cx="290" cy="298" r="5" fill="#f5c84c"/>
+    <rect x="250" y="58" width="34" height="80" fill="#14151a"/>
+    <path d="M240 58 C 250 26 286 26 296 58" fill="none" stroke="#f1ede4" stroke-width="10"/>
+  </g>
+  <g fill="#2d4bff">
+    <circle cx="120" cy="160" r="3"/><circle cx="260" cy="110" r="2.5"/><circle cx="420" cy="70" r="3"/><circle cx="600" cy="150" r="2.5"/>
+    <circle cx="760" cy="90" r="3"/><circle cx="1080" cy="120" r="2.5"/><circle cx="1120" cy="380" r="3"/><circle cx="80" cy="420" r="2.5"/>
+    <circle cx="700" cy="300" r="2.5"/><circle cx="320" cy="260" r="2.5"/><circle cx="520" cy="110" r="2.5"/><circle cx="1160" cy="250" r="2.5"/>
+  </g>
+  <path d="M690 760 C 760 700 860 706 940 760 C 860 806 760 806 690 760Z" fill="#c9d8ea" opacity="0.8"/>
+  <rect x="40" y="40" width="1120" height="820" fill="none" stroke="#14151a" stroke-width="2" opacity="0.35"/>
+  <text x="72" y="100" font-family="Consolas, monospace" font-size="24" letter-spacing="4" fill="#14151a">FRAME 03 / 03</text>
+</svg>

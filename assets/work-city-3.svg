@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 900" role="img" aria-label="Пульс города — мост">
+  <defs>
+    <linearGradient id="fog" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#171b33"/>
+      <stop offset="1" stop-color="#0a0b13"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="900" fill="url(#fog)"/>
+  <circle cx="860" cy="230" r="106" fill="#f5c84c" opacity="0.9"/>
+  <circle cx="860" cy="230" r="168" fill="none" stroke="#f5c84c" stroke-width="2" opacity="0.45"/>
+  <path d="M0 620 C 220 600 380 590 520 560 C 660 530 820 540 1200 610 L1200 900 L0 900Z" fill="#0c0f1d"/>
+  <path d="M0 640 C 300 628 520 612 740 640 C 940 666 1060 660 1200 640" fill="none" stroke="#f1ede4" stroke-width="12"/>
+  <g stroke="#f1ede4" stroke-width="10">
+    <path d="M170 640 V470"/><path d="M420 622 V360"/><path d="M700 606 V330"/><path d="M980 624 V430"/>
+  </g>
+  <g stroke="#ff5b35" stroke-width="4">
+    <path d="M170 640 C 270 520 350 430 420 360"/>
+    <path d="M420 360 C 510 420 610 480 700 330"/>
+    <path d="M700 330 C 800 420 890 500 980 430"/>
+    <path d="M980 430 C 1040 500 1100 560 1200 610"/>
+  </g>
+  <g fill="#ff5b35">
+    <circle cx="170" cy="460" r="13"/><circle cx="420" cy="350" r="15"/><circle cx="700" cy="320" r="13"/><circle cx="980" cy="420" r="14"/>
+  </g>
+  <g fill="#f5c84c" opacity="0.45">
+    <ellipse cx="170" cy="740" rx="30" ry="70"/><ellipse cx="420" cy="760" rx="34" ry="80"/><ellipse cx="700" cy="744" rx="30" ry="70"/><ellipse cx="980" cy="758" rx="36" ry="82"/>
+  </g>
+  <g stroke="#8fa0ff" stroke-width="2" opacity="0.35">
+    <path d="M0 700 H1200"/><path d="M0 780 H1200"/><path d="M0 860 H1200"/>
+  </g>
+  <rect x="40" y="40" width="1120" height="820" fill="none" stroke="#f1ede4" stroke-width="2" opacity="0.35"/>
+  <text x="72" y="100" font-family="Consolas, monospace" font-size="24" letter-spacing="4" fill="#f1ede4">FRAME 03 / 03</text>
+</svg>

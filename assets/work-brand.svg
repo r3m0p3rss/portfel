@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 900" role="img" aria-label="Айдентика Контур — обложка">
+  <rect width="1200" height="900" fill="#f1ede4"/>
+  <rect x="0" y="0" width="70" height="900" fill="#ff5b35"/>
+  <g transform="translate(130 170)">
+    <rect x="0" y="0" width="380" height="380" fill="none" stroke="#14151a" stroke-width="26"/>
+    <rect x="190" y="130" width="380" height="380" fill="#2d4bff" opacity="0.92"/>
+    <rect x="190" y="130" width="380" height="380" fill="none" stroke="#14151a" stroke-width="14"/>
+    <circle cx="316" cy="256" r="52" fill="#f5c84c" stroke="#14151a" stroke-width="10"/>
+  </g>
+  <text x="105" y="690" font-family="Arial, sans-serif" font-weight="900" font-size="150" letter-spacing="-8" fill="#14151a">КОНТУР</text>
+  <text x="112" y="748" font-family="Consolas, monospace" font-size="24" letter-spacing="6" fill="#6c665c">АРХИТЕКТУРА · ГРАФИКА · 2025</text>
+  <g stroke="#14151a" stroke-width="2" opacity="0.35">
+    <path d="M100 792 H1100"/><path d="M100 828 H1100"/>
+  </g>
+  <rect x="40" y="40" width="1120" height="820" fill="none" stroke="#14151a" stroke-width="2" opacity="0.45"/>
+  <text x="1128" y="842" text-anchor="end" font-family="Consolas, monospace" font-size="22" letter-spacing="3" fill="#14151a">PROJECT · 2025</text>
+</svg>

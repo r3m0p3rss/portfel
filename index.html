@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Алекс Морозов — портфолио</title>
+  <meta name="description" content="Личное портфолио: видео, фотография, интерфейсы и айдентика. Проекты можно смотреть, оценивать и комментировать.">
+  <meta name="theme-color" content="#14151a">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">К содержанию</a>
+
+  <header class="site-header">
+    <a class="brand" href="#/" data-scroll="top" aria-label="На главную">
+      <span class="brand-mark" aria-hidden="true">★</span>
+      <span class="brand-name" data-bind="name">Алекс Морозов</span>
+    </a>
+    <nav class="site-nav" aria-label="Основная навигация">
+      <a href="#/" data-scroll="works">Работы</a>
+      <a href="#/" data-scroll="about">Обо мне</a>
+      <a href="#/" data-scroll="contact">Контакты</a>
+      <a class="nav-edit" href="editor.html">Редактор</a>
+    </nav>
+  </header>
+
+  <div class="demo-banner" id="demoBanner" hidden>
+    Демо-режим: оценки и комментарии сохраняются только в вашем браузере.
+    <a href="README.md">Как включить общие оценки и комментарии</a>
+  </div>
+
+  <main id="main">
+    <section id="homeView">
+      <section class="hero" aria-labelledby="heroTitle">
+        <div class="hero-inner">
+          <div class="hero-copy">
+            <p class="eyebrow" data-bind="eyebrow"></p>
+            <h1 id="heroTitle" class="hero-title" data-bind="name"></h1>
+            <p class="hero-role" data-bind="role"></p>
+            <p class="hero-tagline" data-bind="tagline"></p>
+            <div class="hero-actions">
+              <a class="btn btn-primary" href="#/" data-scroll="works">Смотреть работы</a>
+              <a class="btn btn-ghost" href="#/" data-scroll="contact">Связаться</a>
+            </div>
+          </div>
+          <aside class="hero-feature" id="heroFeature" aria-label="Избранная работа"></aside>
+        </div>
+        <div class="ticker" aria-hidden="true">
+          <div class="ticker-track">
+            <span>Видео</span><span>Фото</span><span>Интерфейсы</span><span>Айдентика</span>
+            <span>Видео</span><span>Фото</span><span>Интерфейсы</span><span>Айдентика</span>
+          </div>
+        </div>
+      </section>
+
+      <section class="section works-section" id="works" aria-labelledby="worksTitle">
+        <div class="section-head">
+          <div>
+            <p class="eyebrow">01 · Работы</p>
+            <h2 id="worksTitle">Избранные проекты</h2>
+          </div>
+          <div class="filters" id="filters" role="group" aria-label="Фильтр по категориям"></div>
+        </div>
+        <div class="works-grid" id="worksGrid" aria-live="polite"></div>
+        <p class="empty-state" id="worksEmpty" hidden>В этой категории пока нет работ.</p>
+      </section>
+
+      <section class="section about-section" id="about" aria-labelledby="aboutTitle">
+        <div class="about-grid">
+          <div>
+            <p class="eyebrow">02 · Обо мне</p>
+            <h2 id="aboutTitle">Делаю понятные вещи с характером</h2>
+          </div>
+          <div class="about-body">
+            <p class="about-lead" data-bind="about"></p>
+            <dl class="facts">
+              <div>
+                <dt>Локация</dt>
+                <dd data-bind="location"></dd>
+              </div>
+              <div>
+                <dt>Инструменты</dt>
+                <dd data-bind="tools"></dd>
+              </div>
+              <div>
+                <dt>Статус</dt>
+                <dd data-bind="status"></dd>
+              </div>
+            </dl>
+          </div>
+        </div>
+      </section>
+
+      <section class="contact-section" id="contact" aria-labelledby="contactTitle">
+        <div class="contact-inner">
+          <p class="eyebrow">03 · Контакты</p>
+          <h2 id="contactTitle">Есть идея или проект?</h2>
+          <p class="contact-text">Напишите — обсудим задачу, сроки и формат работы.</p>
+          <a class="contact-email" id="contactEmail" href="#"></a>
+          <div class="contact-links" id="contactLinks"></div>
+        </div>
+      </section>
+    </section>
+
+    <section id="workView" class="work-view" hidden aria-live="polite"></section>
+  </main>
+
+  <footer class="site-footer">
+    <span data-bind="footer"></span>
+    <span>Статический сайт · оценки и комментарии через Supabase</span>
+  </footer>
+
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+
+  <script src="config.js"></script>
+  <script src="data/projects.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>

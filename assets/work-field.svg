@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 900" role="img" aria-label="Полевой дневник — обложка">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#f5c84c"/>
+      <stop offset="1" stop-color="#ff8d5e"/>
+    </linearGradient>
+    <linearGradient id="hill" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#1f4034"/>
+      <stop offset="1" stop-color="#0f231d"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="900" fill="url(#sky)"/>
+  <circle cx="890" cy="238" r="146" fill="#f1ede4" opacity="0.92"/>
+  <circle cx="890" cy="238" r="104" fill="#ff5b35" opacity="0.85"/>
+  <path d="M0 600 C 190 530 360 558 550 620 C 750 686 960 548 1200 600 L1200 900 L0 900Z" fill="url(#hill)"/>
+  <path d="M0 708 C 250 632 480 722 700 692 C 900 664 1060 628 1200 680 L1200 900 L0 900Z" fill="#14151a"/>
+  <g stroke="#14151a" stroke-width="7" fill="none">
+    <path d="M430 768 C 464 660 382 566 430 420"/>
+  </g>
+  <g fill="#f1ede4" stroke="#14151a" stroke-width="6">
+    <ellipse cx="430" cy="392" rx="34" ry="88" transform="rotate(-8 430 392)"/>
+    <ellipse cx="378" cy="426" rx="30" ry="78" transform="rotate(-48 378 426)"/>
+    <ellipse cx="482" cy="424" rx="30" ry="78" transform="rotate(44 482 424)"/>
+    <ellipse cx="396" cy="474" rx="24" ry="65" transform="rotate(-78 396 474)"/>
+    <ellipse cx="464" cy="472" rx="24" ry="65" transform="rotate(74 464 472)"/>
+    <circle cx="430" cy="434" r="30" fill="#ff5b35"/>
+  </g>
+  <path d="M442 650 C 520 610 570 618 628 646 C 566 692 494 690 442 650Z" fill="#8fe3c0" stroke="#14151a" stroke-width="6"/>
+  <path d="M414 566 C 350 540 300 552 258 586 C 316 614 376 606 414 566Z" fill="#8fe3c0" stroke="#14151a" stroke-width="6"/>
+  <rect x="40" y="40" width="1120" height="820" fill="none" stroke="#14151a" stroke-width="2" opacity="0.55"/>
+  <text x="72" y="98" font-family="Consolas, monospace" font-size="24" letter-spacing="4" fill="#14151a">01 / FIELD NOTES</text>
+  <text x="1128" y="838" text-anchor="end" font-family="Consolas, monospace" font-size="22" letter-spacing="3" fill="#f1ede4">VIDEO · 2026</text>
+</svg>

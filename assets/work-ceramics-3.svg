@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 900" role="img" aria-label="Тихая керамика — вид сверху">
+  <rect width="1200" height="900" fill="#e5dfd2"/>
+  <g stroke="#14151a" stroke-width="4">
+    <circle cx="390" cy="450" r="286" fill="#2d4bff"/>
+    <circle cx="390" cy="450" r="208" fill="#f1ede4"/>
+    <circle cx="390" cy="450" r="140" fill="#ff5b35"/>
+    <circle cx="390" cy="450" r="70" fill="#f5c84c"/>
+  </g>
+  <g stroke="#14151a" stroke-width="4">
+    <circle cx="920" cy="300" r="150" fill="#8fe3c0"/>
+    <circle cx="920" cy="300" r="98" fill="#14151a"/>
+    <circle cx="920" cy="300" r="42" fill="#f1ede4"/>
+  </g>
+  <g stroke="#14151a" stroke-width="4">
+    <rect x="736" y="540" width="360" height="230" rx="18" fill="#f5c84c"/>
+    <path d="M790 606 H1042 M790 656 H1042 M790 706 H974" fill="none" stroke="#14151a" stroke-width="10"/>
+  </g>
+  <g stroke="#14151a" stroke-width="2" opacity="0.28">
+    <path d="M0 150 H1200"/><path d="M0 750 H1200"/><path d="M600 0 V900"/>
+  </g>
+  <text x="70" y="840" font-family="Consolas, monospace" font-size="24" letter-spacing="4" fill="#14151a">FRAME 03 / 03</text>
+  <text x="1130" y="72" text-anchor="end" font-family="Consolas, monospace" font-size="22" letter-spacing="3" fill="#14151a">TOP VIEW</text>
+</svg>

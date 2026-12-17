@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 900" role="img" aria-label="Айдентика Контур — построение знака">
+  <rect width="1200" height="900" fill="#e5dfd2"/>
+  <g stroke="#14151a" stroke-width="1.5" opacity="0.3">
+    <path d="M0 100 H1200"/><path d="M0 200 H1200"/><path d="M0 300 H1200"/><path d="M0 400 H1200"/><path d="M0 500 H1200"/><path d="M0 600 H1200"/><path d="M0 700 H1200"/><path d="M0 800 H1200"/>
+    <path d="M100 0 V900"/><path d="M200 0 V900"/><path d="M300 0 V900"/><path d="M400 0 V900"/><path d="M500 0 V900"/><path d="M600 0 V900"/><path d="M700 0 V900"/><path d="M800 0 V900"/><path d="M900 0 V900"/><path d="M1000 0 V900"/><path d="M1100 0 V900"/>
+  </g>
+  <g transform="translate(260 190)">
+    <rect x="0" y="0" width="380" height="380" fill="none" stroke="#14151a" stroke-width="28"/>
+    <rect x="190" y="130" width="380" height="380" fill="#2d4bff" opacity="0.9" stroke="#14151a" stroke-width="14"/>
+    <rect x="190" y="130" width="380" height="380" fill="none" stroke="#14151a" stroke-width="14"/>
+    <circle cx="316" cy="256" r="52" fill="#f5c84c" stroke="#14151a" stroke-width="10"/>
+    <circle cx="570" cy="510" r="110" fill="none" stroke="#ff5b35" stroke-width="4" stroke-dasharray="10 10"/>
+    <path d="M-60 380 H0 M570 130 V-40 M570 510 V690 M-60 0 H-130" stroke="#14151a" stroke-width="3"/>
+  </g>
+  <g font-family="Consolas, monospace" font-size="20" fill="#14151a" letter-spacing="2">
+    <text x="880" y="250">МОДУЛЬ 190</text>
+    <text x="880" y="286">УГОЛ 90°</text>
+    <text x="880" y="322">ОБВОД 14 / 28</text>
+    <text x="880" y="358">АКЦЕНТ #FF5B35</text>
+  </g>
+  <rect x="40" y="40" width="1120" height="820" fill="none" stroke="#14151a" stroke-width="2" opacity="0.45"/>
+  <text x="70" y="852" font-family="Consolas, monospace" font-size="24" letter-spacing="4" fill="#14151a">FRAME 03 / 03</text>
+</svg>

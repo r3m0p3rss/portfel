@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 900" role="img" aria-label="Северный маршрут — обложка">
+  <defs>
+    <linearGradient id="sky-n" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#0d1a36"/>
+      <stop offset="0.62" stop-color="#38588c"/>
+      <stop offset="1" stop-color="#f2a65a"/>
+    </linearGradient>
+    <linearGradient id="lake-n" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#203554"/>
+      <stop offset="1" stop-color="#0b1528"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="900" fill="url(#sky-n)"/>
+  <circle cx="840" cy="470" r="96" fill="#ff5b35"/>
+  <circle cx="840" cy="470" r="150" fill="none" stroke="#f5c84c" stroke-width="2" opacity="0.55"/>
+  <path d="M0 560 L150 420 L260 500 L390 330 L520 520 L640 430 L760 540 L900 380 L1030 520 L1130 430 L1200 500 V640 H0Z" fill="#243a63"/>
+  <path d="M390 330 L438 398 L408 386 L380 414 L342 386Z" fill="#f1ede4"/>
+  <path d="M900 380 L948 442 L918 430 L892 462 L856 430Z" fill="#f1ede4" opacity="0.9"/>
+  <path d="M0 590 L190 500 L330 560 L470 480 L620 580 L780 500 L940 590 L1080 520 L1200 580 V650 H0Z" fill="#162746"/>
+  <path d="M0 640 H1200 V900 H0Z" fill="url(#lake-n)"/>
+  <g opacity="0.45">
+    <path d="M0 660 H1200" stroke="#f5c84c" stroke-width="3"/>
+    <path d="M240 692 H620" stroke="#ff5b35" stroke-width="4"/>
+    <path d="M760 706 H1040" stroke="#8fa0ff" stroke-width="4"/>
+    <path d="M380 742 H820" stroke="#f1ede4" stroke-width="2"/>
+    <path d="M100 778 H430" stroke="#f5c84c" stroke-width="2"/>
+    <path d="M690 806 H1100" stroke="#f1ede4" stroke-width="2"/>
+  </g>
+  <g transform="translate(520 612)">
+    <path d="M0 42 L46 0 L92 42Z" fill="#ff5b35" stroke="#14151a" stroke-width="4"/>
+    <rect x="38" y="38" width="16" height="34" fill="#14151a"/>
+    <path d="M-38 46 L46 18 L130 46" fill="none" stroke="#f1ede4" stroke-width="3"/>
+  </g>
+  <rect x="40" y="40" width="1120" height="820" fill="none" stroke="#f1ede4" stroke-width="2" opacity="0.4"/>
+  <text x="72" y="100" font-family="Consolas, monospace" font-size="24" letter-spacing="4" fill="#f1ede4">05 / NORTH ROUTE</text>
+  <text x="1128" y="842" text-anchor="end" font-family="Consolas, monospace" font-size="22" letter-spacing="3" fill="#f1ede4">PHOTO · 2024</text>
+</svg>

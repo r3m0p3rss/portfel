@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 900" role="img" aria-label="Тихая керамика — обложка">
+  <rect width="1200" height="900" fill="#2d4bff"/>
+  <circle cx="900" cy="240" r="190" fill="#f5c84c"/>
+  <path d="M0 710 H1200 V900 H0Z" fill="#14151a"/>
+  <g stroke="#14151a" stroke-width="7">
+    <path d="M475 706 C 420 600 432 470 490 390 C 520 350 500 310 482 280 H 650 C 632 310 612 350 642 390 C 700 470 712 600 657 706Z" fill="#f1ede4"/>
+    <path d="M492 500 C 550 530 610 530 674 500" fill="none" stroke="#ff5b35" stroke-width="16"/>
+    <path d="M244 706 C 214 610 228 500 274 446 C 292 424 280 404 266 384 H 354 C 340 404 328 424 346 446 C 392 500 406 610 376 706Z" fill="#f5c84c"/>
+    <path d="M764 706 C 732 642 738 568 772 522 H 966 C 1000 568 1006 642 974 706Z" fill="#8fe3c0"/>
+    <path d="M766 566 H972" fill="none" stroke="#14151a" stroke-width="6"/>
+  </g>
+  <g stroke="#f1ede4" stroke-width="2" opacity="0.25">
+    <path d="M0 160 H1200"/><path d="M0 300 H1200"/><path d="M1200 0 V900" opacity="0.3"/>
+  </g>
+  <rect x="40" y="40" width="1120" height="820" fill="none" stroke="#f1ede4" stroke-width="2" opacity="0.55"/>
+  <text x="72" y="100" font-family="Consolas, monospace" font-size="24" letter-spacing="4" fill="#f1ede4">02 / QUIET CERAMICS</text>
+  <text x="1128" y="842" text-anchor="end" font-family="Consolas, monospace" font-size="22" letter-spacing="3" fill="#f1ede4">PHOTO · 2025</text>
+</svg>

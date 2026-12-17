@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 900" role="img" aria-label="Айдентика Контур — носители">
+  <rect width="1200" height="900" fill="#14151a"/>
+  <circle cx="960" cy="220" r="190" fill="#2d4bff" opacity="0.9"/>
+  <g transform="translate(130 430) rotate(-12)">
+    <rect x="0" y="0" width="500" height="300" fill="#f1ede4" stroke="#ff5b35" stroke-width="8"/>
+    <rect x="40" y="40" width="90" height="90" fill="none" stroke="#14151a" stroke-width="10"/>
+    <rect x="86" y="84" width="90" height="90" fill="#2d4bff" opacity="0.9"/>
+    <text x="40" y="232" font-family="Arial, sans-serif" font-weight="900" font-size="54" letter-spacing="-2" fill="#14151a">КОНТУР</text>
+    <text x="40" y="266" font-family="Consolas, monospace" font-size="17" letter-spacing="3" fill="#6c665c">ARCH / GRAPHIC</text>
+  </g>
+  <g transform="translate(390 330) rotate(3)">
+    <rect x="0" y="0" width="500" height="300" fill="#ff5b35" stroke="#14151a" stroke-width="8"/>
+    <text x="40" y="86" font-family="Consolas, monospace" font-size="20" letter-spacing="3" fill="#14151a">ALEX MOROZOV</text>
+    <text x="40" y="126" font-family="Consolas, monospace" font-size="18" letter-spacing="2" fill="#14151a">ART DIRECTOR</text>
+    <path d="M40 196 H460" stroke="#14151a" stroke-width="3"/>
+    <text x="40" y="244" font-family="Arial, sans-serif" font-weight="900" font-size="42" fill="#14151a">hello@kontur.ru</text>
+  </g>
+  <g transform="translate(660 520) rotate(-5)">
+    <rect x="0" y="0" width="410" height="250" fill="#2d4bff" stroke="#f1ede4" stroke-width="6"/>
+    <g transform="translate(40 40)">
+      <rect x="0" y="0" width="70" height="70" fill="none" stroke="#f1ede4" stroke-width="8"/>
+      <rect x="38" y="34" width="70" height="70" fill="none" stroke="#f5c84c" stroke-width="8"/>
+    </g>
+    <text x="40" y="208" font-family="Arial, sans-serif" font-weight="900" font-size="38" fill="#f1ede4">КОНТУР</text>
+  </g>
+  <g stroke="#f1ede4" stroke-width="2" opacity="0.25">
+    <path d="M0 140 H1200"/><path d="M0 760 H1200"/><path d="M1200 0 V900"/>
+  </g>
+  <rect x="40" y="40" width="1120" height="820" fill="none" stroke="#f1ede4" stroke-width="2" opacity="0.4"/>
+  <text x="70" y="852" font-family="Consolas, monospace" font-size="24" letter-spacing="4" fill="#f1ede4">FRAME 02 / 03</text>
+</svg>

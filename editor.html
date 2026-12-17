@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Редактор портфолио</title>
+  <meta name="description" content="Редактор контента личного портфолио: профиль, работы, изображения и публикация на GitHub.">
+  <meta name="theme-color" content="#14151a">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="editor.css">
+</head>
+<body class="editor-body">
+  <a class="skip-link" href="#editorMain">К редактору</a>
+
+  <header class="editor-header">
+    <a class="brand" href="index.html">
+      <span class="brand-mark" aria-hidden="true">★</span>
+      <span class="brand-name">Редактор портфолио</span>
+    </a>
+    <div class="editor-actions">
+      <a class="btn btn-ghost-editor" id="openSiteLink" href="index.html" target="_blank" rel="noopener">Открыть сайт ↗</a>
+      <button class="btn btn-ghost-editor" id="saveDraftBtn" type="button">Сохранить черновик</button>
+      <button class="btn btn-dark" id="publishBtn" type="button">Опубликовать на GitHub</button>
+    </div>
+  </header>
+
+  <main class="editor-main" id="editorMain">
+    <div class="editor-note">
+      <strong>Как это работает.</strong> Черновик хранится только в этом браузере. Чтобы изменения увидели все посетители, нажмите «Опубликовать на GitHub» — сайт на GitHub Pages обновится через 1–2 минуты. Перед первой публикацией заполните вкладку «Публикация».
+    </div>
+
+    <div class="editor-tabs" role="tablist" aria-label="Разделы редактора">
+      <button type="button" class="editor-tab" id="tabProfile" role="tab" aria-selected="true" aria-controls="panelProfile">Профиль</button>
+      <button type="button" class="editor-tab" id="tabWorks" role="tab" aria-selected="false" aria-controls="panelWorks">Работы</button>
+      <button type="button" class="editor-tab" id="tabSettings" role="tab" aria-selected="false" aria-controls="panelSettings">Публикация</button>
+    </div>
+
+    <section class="editor-panel" id="panelProfile" role="tabpanel" aria-labelledby="tabProfile">
+      <div class="panel-head">
+        <div>
+          <p class="eyebrow">Раздел 01</p>
+          <h2>Профиль</h2>
+        </div>
+        <p class="panel-hint">Эти данные показываются в шапке, hero-блоке, разделе «Обо мне» и контактах.</p>
+      </div>
+      <div class="form-grid" id="profileForm"></div>
+    </section>
+
+    <section class="editor-panel" id="panelWorks" role="tabpanel" aria-labelledby="tabWorks" hidden>
+      <div class="panel-head">
+        <div>
+          <p class="eyebrow">Раздел 02</p>
+          <h2>Работы</h2>
+        </div>
+        <p class="panel-hint">Добавляйте видео, фото и проекты. Для видео лучше использовать ссылку на YouTube, Rutube или VK Video — большие файлы не стоит хранить в репозитории.</p>
+      </div>
+      <div class="editor-works-layout">
+        <aside class="works-sidebar" aria-label="Список работ">
+          <div class="sidebar-head">
+            <span class="sidebar-title">Все работы</span>
+            <button type="button" class="btn btn-dark btn-small" id="addWorkBtn">+ Добавить</button>
+          </div>
+          <div class="work-list" id="workList"></div>
+          <p class="sidebar-hint">Порядок в списке — порядок карточек на сайте.</p>
+        </aside>
+        <div class="work-editor" id="workEditor"></div>
+      </div>
+    </section>
+
+    <section class="editor-panel" id="panelSettings" role="tabpanel" aria-labelledby="tabSettings" hidden>
+      <div class="panel-head">
+        <div>
+          <p class="eyebrow">Раздел 03</p>
+          <h2>Публикация на GitHub</h2>
+        </div>
+        <p class="panel-hint">Токен хранится только в этой вкладке браузера и не попадает в файлы сайта. После закрытия вкладки его нужно ввести заново.</p>
+      </div>
+
+      <div class="form-grid" id="settingsForm"></div>
+
+      <div class="editor-inline-actions">
+        <button type="button" class="btn btn-ghost-editor" id="checkRepoBtn">Проверить доступ</button>
+        <button type="button" class="btn btn-ghost-editor" id="forgetTokenBtn">Забыть токен</button>
+        <span class="form-note" id="repoStatus" role="status"></span>
+      </div>
+
+      <div class="editor-help">
+        <h3>Что нужно один раз сделать в GitHub</h3>
+        <ol>
+          <li>Создайте публичный репозиторий, например <code>portfolio</code>, и загрузите в него папку <code>portfolio</code> целиком (файлы <code>index.html</code>, <code>styles.css</code>, <code>app.js</code>, <code>data/</code>, <code>assets/</code> и остальные).</li>
+          <li>В настройках репозитория откройте <code>Settings → Pages</code>, выберите <code>Deploy from a branch</code>, ветку <code>main</code> и папку <code>/ (root)</code>. Сайт появится по адресу <code>https://ваш-логин.github.io/portfolio/</code>.</li>
+          <li>Создайте fine-grained token в <code>GitHub → Settings → Developer settings → Personal access tokens → Fine-grained tokens</code>. Доступ: только этот репозиторий, право <code>Contents: Read and write</code>.</li>
+          <li>Заполните поля выше: логин, репозиторий, ветку и токен. Если сайт лежит не в корне репозитория, укажите папку сайта, например <code>portfolio</code>.</li>
+          <li>Для общих оценок и комментариев подключите Supabase: выполните <code>supabase-schema.sql</code> в SQL Editor и вставьте URL и anon key в <code>config.js</code>.</li>
+        </ol>
+        <p>Подробная инструкция — в файле <code>README.md</code> рядом с сайтом.</p>
+      </div>
+
+      <div class="export-row">
+        <button type="button" class="btn btn-ghost-editor" id="downloadBtn">Скачать data/projects.js</button>
+        <button type="button" class="btn btn-ghost-editor" id="resetDraftBtn">Сбросить черновик</button>
+      </div>
+    </section>
+
+    <p class="editor-message" id="editorMessage" role="status" aria-live="polite"></p>
+  </main>
+
+  <script src="data/projects.js"></script>
+  <script src="editor.js"></script>
+</body>
+</html>

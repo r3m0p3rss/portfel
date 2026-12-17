@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 900" role="img" aria-label="Полевой дневник — кадр крупным планом">
+  <defs>
+    <radialGradient id="glow" cx="0.72" cy="0.28" r="0.75">
+      <stop offset="0" stop-color="#2d5a45"/>
+      <stop offset="1" stop-color="#0f1719"/>
+    </radialGradient>
+  </defs>
+  <rect width="1200" height="900" fill="url(#glow)"/>
+  <circle cx="870" cy="230" r="138" fill="#ff5b35"/>
+  <circle cx="870" cy="230" r="190" fill="none" stroke="#f5c84c" stroke-width="2" opacity="0.6"/>
+  <g stroke="#0f1719" stroke-width="8" fill="none">
+    <path d="M300 890 C 360 720 270 600 340 470"/>
+    <path d="M1030 880 C 960 690 1080 560 1000 420"/>
+  </g>
+  <g fill="#f1ede4" stroke="#0f1719" stroke-width="7">
+    <ellipse cx="300" cy="398" rx="60" ry="132" transform="rotate(-10 300 398)"/>
+    <ellipse cx="218" cy="456" rx="52" ry="112" transform="rotate(-48 218 456)"/>
+    <ellipse cx="386" cy="452" rx="52" ry="112" transform="rotate(44 386 452)"/>
+    <circle cx="300" cy="450" r="46" fill="#f5c84c"/>
+  </g>
+  <g fill="#ffb39f" stroke="#0f1719" stroke-width="7">
+    <ellipse cx="1004" cy="372" rx="48" ry="112" transform="rotate(12 1004 372)"/>
+    <ellipse cx="1084" cy="418" rx="42" ry="96" transform="rotate(52 1084 418)"/>
+    <ellipse cx="926" cy="418" rx="42" ry="96" transform="rotate(-48 926 418)"/>
+    <circle cx="1004" cy="416" r="36" fill="#2d4bff"/>
+  </g>
+  <g stroke="#f1ede4" stroke-width="1.5" opacity="0.2">
+    <path d="M0 150 H1200"/><path d="M0 300 H1200"/><path d="M0 450 H1200"/><path d="M0 600 H1200"/><path d="M0 750 H1200"/>
+  </g>
+  <text x="70" y="840" font-family="Consolas, monospace" font-size="24" letter-spacing="4" fill="#f1ede4">FRAME 02 / 04</text>
+  <text x="1130" y="82" text-anchor="end" font-family="Consolas, monospace" font-size="22" letter-spacing="3" fill="#f5c84c">15:42</text>
+</svg>

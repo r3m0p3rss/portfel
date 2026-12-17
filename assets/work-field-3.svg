@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 900" role="img" aria-label="Полевой дневник — горизонт">
+  <defs>
+    <linearGradient id="dusk" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#f1ede4"/>
+      <stop offset="0.58" stop-color="#f5c84c"/>
+      <stop offset="1" stop-color="#ff8d5e"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="900" fill="url(#dusk)"/>
+  <circle cx="600" cy="520" r="172" fill="#ff5b35"/>
+  <circle cx="600" cy="520" r="226" fill="none" stroke="#14151a" stroke-width="2" opacity="0.45"/>
+  <path d="M0 590 C 240 560 430 610 640 590 C 850 570 1020 540 1200 584 L1200 900 L0 900Z" fill="#1f4034"/>
+  <path d="M0 650 C 260 620 470 674 700 646 C 900 622 1050 616 1200 640 L1200 900 L0 900Z" fill="#14151a"/>
+  <g stroke="#f5c84c" stroke-width="3" opacity="0.55">
+    <path d="M80 900 C 150 780 260 716 380 682"/>
+    <path d="M200 900 C 280 790 390 734 520 704"/>
+    <path d="M340 900 C 410 806 520 754 650 726"/>
+    <path d="M820 900 C 760 800 660 748 540 720"/>
+    <path d="M980 900 C 910 800 800 748 680 724"/>
+    <path d="M1130 900 C 1050 804 940 756 820 734"/>
+  </g>
+  <path d="M604 760 C 616 700 586 660 598 604" fill="none" stroke="#f1ede4" stroke-width="6"/>
+  <g fill="#f1ede4" stroke="#14151a" stroke-width="5">
+    <ellipse cx="598" cy="586" rx="20" ry="46" transform="rotate(-6 598 586)"/>
+    <ellipse cx="570" cy="606" rx="18" ry="42" transform="rotate(-50 570 606)"/>
+    <ellipse cx="626" cy="606" rx="18" ry="42" transform="rotate(48 626 606)"/>
+    <circle cx="598" cy="608" r="17" fill="#2d4bff"/>
+  </g>
+  <rect x="40" y="40" width="1120" height="820" fill="none" stroke="#14151a" stroke-width="2" opacity="0.5"/>
+  <text x="72" y="96" font-family="Consolas, monospace" font-size="24" letter-spacing="4" fill="#14151a">FRAME 03 / 04</text>
+</svg>

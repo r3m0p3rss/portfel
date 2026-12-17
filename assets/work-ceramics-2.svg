@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 900" role="img" aria-label="Тихая керамика — крупный план">
+  <rect width="1200" height="900" fill="#14151a"/>
+  <rect x="0" y="0" width="520" height="900" fill="#2d4bff"/>
+  <circle cx="270" cy="240" r="150" fill="#f5c84c"/>
+  <path d="M0 700 H1200 V900 H0Z" fill="#0b0c10"/>
+  <g stroke="#f1ede4" stroke-width="7">
+    <path d="M560 706 C 500 590 520 452 594 374 C 628 338 606 300 584 264 H 800 C 778 300 756 338 790 374 C 864 452 884 590 824 706Z" fill="#f1ede4"/>
+    <path d="M590 512 C 660 546 730 546 798 512" fill="none" stroke="#ff5b35" stroke-width="18"/>
+    <path d="M616 330 H 770" fill="none" stroke="#14151a" stroke-width="7"/>
+  </g>
+  <g stroke="#14151a" stroke-width="3" opacity="0.35">
+    <path d="M684 400 C 660 470 660 560 684 690"/>
+    <path d="M730 400 C 754 470 754 560 730 690"/>
+  </g>
+  <path d="M900 170 C 1050 140 1130 250 1090 380 C 1050 510 910 520 838 430 C 770 344 800 196 900 170Z" fill="#8fe3c0" stroke="#14151a" stroke-width="6"/>
+  <path d="M914 230 C 1004 214 1038 300 1010 372 C 982 444 898 448 858 398 C 816 346 838 244 914 230Z" fill="none" stroke="#14151a" stroke-width="5"/>
+  <text x="70" y="840" font-family="Consolas, monospace" font-size="24" letter-spacing="4" fill="#f1ede4">FRAME 02 / 03</text>
+  <text x="1130" y="82" text-anchor="end" font-family="Consolas, monospace" font-size="22" letter-spacing="3" fill="#14151a">STILL LIFE</text>
+</svg>
